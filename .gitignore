@@ -1,0 +1,44 @@
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Java / Gradle
+.gradle/
+build/
+target/
+*.class
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node.js / React
+node_modules/
+dist/
+coverage/
+
+# IDE
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Logs and runtime data
+*.log
+*.pid
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# OS
+.DS_Store
+Thumbs.db
